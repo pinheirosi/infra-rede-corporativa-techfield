@@ -2,7 +2,7 @@
 
 Implantação, documentação e monitoramento de uma rede corporativa completa em rack físico de 44U, integrando roteamento avançado, segmentação por VLANs, virtualização de servidores, controle de domínio e portal web interativo.
 
-🌐 **Acesse a o site que esta rodando dentro dessa infraestrutura local** https://techfield.pages.dev/ [techfield.pages.dev](https://pages.dev)
+🌐 **Acesse a o site que esta rodando dentro dessa infraestrutura local**  https://techfield.pages.dev/
 
 ---
 
