@@ -48,3 +48,17 @@ A infraestrutura atende quatro setores corporativos (**Recepção, Administraç�
 * **`docs/`**: Documentação técnica operacional, guia de implantação e evidências de testes.
 * **`configs/`**: Arquivos de configuração sanitizados do MikroTik e Switches TP-Link.
 * **`web-portal/`**: Código-fonte do portal interativo de arquitetura e simulação de pacotes.
+---
+
+## 📸 Galeria de Evidências (Implantação Física e Lógica)
+
+### Rack Físico Final (44U)
+<img src="docs/evidencias-prints/O%20rack%20como%20est%C3%A1%20hoje-%20roteador%20e%20Wi-Fi%20no%20topo,%20patch%20panels,%20organizadores,%20os%20dois%20switches%20e%20o%20servidor%20Dell.png" alt="Rack Físico Final" width="600">
+
+### Ambiente Virtualizado (Proxmox VE — 4 VMs Ativas)
+<img src="docs/evidencias-prints/O%20Proxmox%20com%20as%20quatro%20m%C3%A1quinas%20virtuais%20ligadas-%20Zabbix,%20Windows%20Server,%20pfSense%20e%20o%20servidor%20deste%20site.png" alt="Proxmox VMs" width="600">
+
+### Segmentação de VLANs no MikroTik
+<img src="docs/evidencias-prints/O%20MikroTik%20com%20uma%20rede%20(VLAN)%20para%20cada%20setor%20Recep%C3%A7%C3%A3o,%20Administra%C3%A7%C3%A3o,%20RH,%20TI,%20Visitantes,%20Ger%C3%AAncia%20e%20a%20liga%C3%A7%C3%A3o%20com%20o%20pfSense.png" alt="VLANs MikroTik" width="600">
+
+*(Veja todas as 26 evidências e testes completos na pasta [`docs/evidencias-prints/`](docs/evidencias-prints/))*
